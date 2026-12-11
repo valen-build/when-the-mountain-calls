@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="screen">
+  <header id="top"></header>
+  <main>
+    <section id="mapbox"><pre id="map" aria-label="Region map"></pre><div id="overlay"></div></section>
+    <aside id="side"></aside>
+  </main>
+  <section id="bottom"></section>
+  <footer id="foot">
+    <span>Move: arrows · hjkl yubn · numpad &nbsp;│&nbsp; Shift+dir shove &nbsp;│&nbsp; f+dir sling &nbsp;│&nbsp; c brace &nbsp;│&nbsp; q herbs &nbsp;│&nbsp; . wait &nbsp;│&nbsp; bump ? † Ω ⌂ to talk, read, open</span>
+    <span class="credits">Credits: an original game; every tile is a text glyph drawn by its own code (no art pack used) · type: DejaVu Sans Mono / your system monospace</span>
+  </footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
